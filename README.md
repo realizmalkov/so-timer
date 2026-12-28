@@ -5,7 +5,7 @@
 ## Install
 
 ### Clone
-`git clone https://github.com/realizmalkov/timer-yes .`
+`git clone https://github.com/realizmalkov/so-timer .`
 ### requirements.txt
 `pip install -r requirements.txt`
 ## Koмпиляция
