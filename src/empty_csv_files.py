@@ -9,6 +9,6 @@ def empty_csv_files():
         csvwriter = csv.writer(csvfile)
         csvwriter.writerow(["HEUIAUOLO"])
 
-    with open("set_time,csv", "w", encoding="utf-8") as csvfile:
+    with open("set_time.csv", "w", encoding="utf-8") as csvfile:
         csvwriter = csv.writer(csvfile)
         csvwriter.writerow(["NONSENSE"])
