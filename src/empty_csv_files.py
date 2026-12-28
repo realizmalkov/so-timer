@@ -3,9 +3,9 @@ import csv
 def empty_csv_files():
     with open("task_table.csv", "w") as csvfile:
         csvwriter = csv.writer(csvfile)
-        csvwriter.writerow(["Название задачи", "Отведено на задачу (в минутах)'])
+        csvwriter.writerow(["Название задачи", "Отведено на задачу (в минутах)'"])
 
-    with open("time_air.csv", "w") as csvfile:
+    with open("time_fair.csv", "w") as csvfile:
         csvwriter = csv.writer(csvfile)
         csvwriter.writerow(["HEUIAUOLO"])
 
