@@ -13,5 +13,5 @@
 ### Windows
 
 ### Linux
-`cd src`
+`cd src`\
 `pyinstaller --add-data "fonts/RobotoSerif-SemiBold.ttf:fonts" main.py`
